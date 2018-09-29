@@ -10,11 +10,11 @@
 
 **5d.** Explain how the programs you wrote for requirements 5a, 5b, and 5c process inputs, how they make decisions based on those inputs, and how they provide outputs based on the decision making.
 
+Boys - get as far as you can.  If you are not done with Requirement 5 by November 18 then we can continue it into December and even into the Spring.  Winter break from school should be a good time to finish this work if you are close. 
+
 ## Programming resources
 
 Here are some links to help get started with Requirement 5.  If you have any questions please send me an email.  If you have  useful websites that you like to share with the class then please send them to me so i can review it and share it.  There are many resources on the Net when it comes to programming.
-
-Boys - get as far as you can.  If you are not done with Requirement 5 by November 18 then we can continue it into December and even into the Spring.  Winter break from school should be a good time to finish this work if you are close. 
 
 http://www.code.org - a great place to start and seems to use scratch to teach programming with in small manageable steps with some videos from some famous people in computing and software
 
