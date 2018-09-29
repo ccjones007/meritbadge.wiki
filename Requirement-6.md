@@ -22,7 +22,7 @@ https://studio.code.org/s/express/stage/2/puzzle/1 - great online tutorial that 
  
 https://scratch.mit.edu - is one of the best place to get started with programming after doing the code.org tutorial.  Make an account so your scout can save and share their work.
 
-https://repl.it  or https://trinket.io are good place to do programming in a browser which means no downloading and installing of software.  Lets you try other languages that are not graphical like scratch like Python, html/javascript, ruby, Java, etc.
+https://repl.it  or https://trinket.io are good place to do programming in a browser which means no downloading and installing of software.  Lets you try other languages that are not graphical like scratch like Python, html/Javascript, ruby, Java, etc.
 
 Here is a share link from my repl.it account for a calculator. The Scouts can work on completed it by looking at the TODOs:  https://repl.it/@christopherjones/Calulcator1-1
 
@@ -30,7 +30,7 @@ Code Academy - has Ruby language, Python language, and Javascript - you write th
 
 http://www.codecademy.com/en/tracks/python - the Python tutorial.
 
-http://www.codecademy.com/en/tracks/javascript - the javascript tutorial.
+http://www.codecademy.com/en/tracks/javascript - the Javascript tutorial.
 
 Learn Python - another online (browser) tutorial
 
