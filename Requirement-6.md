@@ -1,6 +1,8 @@
-# Requirement 6 for the Programming Merit Badge
+# Requirement 6 Information
 
-## Projects:
+The coding projects/requirements can be emailed to me and/or shared in the second session.
+
+## Projects/Requirements:
 
 **5a.** With your counselor’s approval, choose a sample program. Then, as a minimum, modify the code or add a function or subprogram to it. Debug and demonstrate the modified program to your counselor.
 
