@@ -36,10 +36,10 @@ _- The class slides have information that relates to a few of the requirements._
 
 So those requirements above are the non-programming requirements. You should try to get those done as soon as possible so you can start in on requirement 5 which is 3 different programs in 3 different languages for 3 different industries.
 
-**Requirement 6** is all about programming (writing code). Click here for information on it.
+**Requirement 5** is all about programming (writing code). [Click here](https://github.com/ccjones007/meritbadge/wiki/Requirement-6) for information on it.
 
 ***
 
-The slides for the classes will be posted here for download.
+The slides for the classes will be posted here for [download](https://github.com/ccjones007/meritbadge/tree/master/class-slides).
 
 More to come!!!
