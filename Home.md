@@ -30,7 +30,7 @@ Listed below are the requirements with [] that states how the requirement is com
   **5** - (see paragraph below 6.)
 
   **6.** [in class - bring to class for discussion] Pick one career opportunity in programming and research the education, training, and expereince required.  Discuss with class and explain why the career might be of interest to you.  
-   - you can write this one up but we will try to share them with the rest of the class.
+   - you can write this one up and we will try to share them with the rest of the class.
 
 _- The class slides have information that relates to a few of the requirements._
 
