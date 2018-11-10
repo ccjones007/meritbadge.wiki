@@ -7,7 +7,7 @@
 
 This is a useful site for the Programming Merit Badge: http://boyslife.org/section/about-scouts/merit-badge-resources/programming/  The site can be used to help complete some of the requirements.
 
-Listed below are the requirements with [] that states how the requirement is completed.
+Listed below are the requirements with **[]** that states how the requirement is completed.
 
   **1a.** [with Troop] Up-to-date Cyber Chip - we www.scouting.org/cyberchip for details.
 
