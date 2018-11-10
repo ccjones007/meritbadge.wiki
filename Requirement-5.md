@@ -1,4 +1,4 @@
-# Requirement 6 Information
+# Requirement 5 Information
 
 The coding projects/requirements can be emailed to me and/or shared in the second session.
 
