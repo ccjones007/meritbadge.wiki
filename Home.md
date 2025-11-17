@@ -1,4 +1,6 @@
-# Welcome to the STEM University Merit Badge
+# :warning: **NOTE: This is outdated for 2025 class.**
+
+# Welcome to the STEM University Merit Badge 
 
 * Instructor: Chris Jones
 * Dates: Sept 15th and Nov 17th
